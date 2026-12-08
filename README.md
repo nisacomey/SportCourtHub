@@ -61,13 +61,27 @@ The objectives of developing SportCourtHub are:
 
 
 ### 7. Sequence Diagram
-
-
+The sequence diagram below illustrate how an IIUM student interacts with **SportCourtHub* when submitting a court booking through the Laravel Model-View-Controller (MVC) flow (Route -> Controller -> Model/Database -> Blade View).
+![Sequence Diagram](sequence-diagram.png)
 
 ### 8. References
-
+- Laravel. (2026). *Laravel documentation*. https://laravel.com/docs
+- Otwell, T. (2026). *Laravel: The PHP framework for web artisans*. https://laravel.com
 
 
 ### 9. Mock-up Design
+1. **Login & Registration Page**
+   Allows students to sign in using their IIUM email and password before making reservations.
+   ![Login Mock-up](1-login.png)
 
+2. **Sports Courts & Equipment Page**
+   Displays available courts (such as Badminton Court A and Futsal Court 1) and sports equipment with quick booking buttons.
+   ![Courts List Mock-up](2-courts.png)
 
+3. **Court Reservation Form Page**
+   Enables students to choose a court or equipment item, select a date and time slot, and confirm a booking.
+   ![Booking Form Mock-up](3-booking-form.png)
+
+4. **My Bookings Management Page**
+   Displays existing bookings with options to edit or cancel a reservation.
+   ![My Bookings Mock-up](4-my-bookings.png)
