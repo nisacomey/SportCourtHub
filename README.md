@@ -20,7 +20,23 @@ In addition, SportCourtHub will allow administrators to manage sports courts, eq
 
 ### 3. Problem Statement
 
-To be updated.
+Currently, managing sports court reservations can be challenging for university students, especially when information about court availability is not easily accessible. Students may need to contact the relevant person or check manually to find out whether a sports court is available.
+
+There are several problems that SportCourtHub aims to address:
+
+1. Difficulty Checking Court Availability
+
+Students may face difficulties in checking available sports courts and time slots before making a reservation. This can make the booking process less convenient and time-consuming.
+
+2. Manual Booking Process
+
+A manual booking process may require students to communicate with administrators to arrange their reservations. This can cause delays and make the booking process less efficient.
+
+3. Difficulty Managing Booking Records
+
+Without a centralised booking system, managing student reservations, updating booking details, and tracking booking status may become challenging for administrators.
+
+Consequently, it is suggested that SportCourtHub offer a centralized web platform that facilitates sports court reservations and aids administrators in more effectively managing booking data.
 
 ### 4. Project Objectives
 
