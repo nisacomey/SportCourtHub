@@ -12,7 +12,11 @@
 
 ### 2. Introduction
 
-To be updated.
+Sports and recreational activities play an important role in promoting a healthy and active lifestyle among university students. At International Islamic University Malaysia (IIUM), students participate in various sports activities, such as badminton, swimming, archery, volley ball and futsal. However, managing sports court reservations can be challenging when students have to check court availability and arrange bookings manually.
+
+A web-based sports court and equipment booking system called SportCourtHub is suggested as a solution to this problem, especially for IIUM students. The Laravel framework will be used in the development of the system, which will give students an easy way to see the sporting facilities that are available, verify booking information, and make online bookings.
+
+In addition, SportCourtHub will allow administrators to manage sports courts, equipment, and student bookings efficiently. Through this system, the booking process can become more organised, accessible, and convenient for the IIUM community.
 
 ### 3. Problem Statement
 
