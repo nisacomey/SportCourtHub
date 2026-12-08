@@ -54,20 +54,20 @@ The objectives of developing SportCourtHub are:
 
 ### 5. Features and Functionalities
 
-To be updated.
+
 
 ### 6. Entity Relationship Diagram (ERD)
 
-To be updated.
+
 
 ### 7. Sequence Diagram
 
-To be updated.
+
 
 ### 8. References
 
-To be updated.
+
 
 ### 9. Mock-up Design
 
-To be updated.
+
