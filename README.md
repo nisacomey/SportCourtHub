@@ -42,15 +42,15 @@ Consequently, it is suggested that SportCourtHub offer a centralized web platfor
 
 The objectives of developing SportCourtHub are:
 
-1.To develop a web-based sports court and equipment booking system using the Laravel framework specifically for IIUM students.
+1. To develop a web-based sports court and equipment booking system using the Laravel framework specifically for IIUM students.
 
-2.To provide information about available sports courts, equipment, and time slots easily accessible to students.
+2. To provide information about available sports courts, equipment, and time slots easily accessible to students.
 
-3.To enable students to make, view, update, and cancel their sports court and equipment reservations online.
+3. To enable students to make, view, update, and cancel their sports court and equipment reservations online.
 
-4.To give administrators a productive platform for handling student reservations, equipment details, and sports court information.
+4. To give administrators a productive platform for handling student reservations, equipment details, and sports court information.
 
-5.To improve the overall booking process by providing a more organised, convenient, and accessible reservation system for the IIUM community.
+5. To improve the overall booking process by providing a more organised, convenient, and accessible reservation system for the IIUM community.
 
 ### 5. Features and Functionalities
 
