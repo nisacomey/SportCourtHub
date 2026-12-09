@@ -92,3 +92,6 @@ The sequence diagram below illustrate how an IIUM student interacts with SportCo
 4. **My Bookings Management Page**
    Displays existing bookings with options to edit or cancel a reservation.
    ![My Bookings Mock-up](4-my-bookings.png)
+   
+### 10. Conclusion
+SportCourtHub aims to provide a convenient and Shariah-compliant solution to sports court and equipment booking challenges at IIUM. By using the Laravel Model-View-Controller architecture, user authentication, and CRUD operations, the system will allow students to manage their reservations more easily while helping administrators manage sports facilities efficiently. Overall, this project aims to create a more organised, accessible, and user-friendly booking experience for the IIUM community.
