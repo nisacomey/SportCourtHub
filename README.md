@@ -53,15 +53,22 @@ The objectives of developing SportCourtHub are:
 5. To improve the overall booking process by providing a more organised, convenient, and accessible reservation system for the IIUM community.
 
 ### 5. Features and Functionalities
-
-
+SportCourtHub provides essential features based on CRUD (Create, Read, Update, Delete) operations and user authentication[cite: 1, 2]:
+- **User Authentication:** Students and administrators can register, log in, and log out of the system[cite: 2].
+- **View Courts & Equipment (Read):** Users can browse available IIUM sports courts (such as badminton and futsal courts) and sports equipment, including hourly rates and availability status.
+- **Create Booking (Create):** Logged-in students can choose a court or equipment item, pick a date and time slot, and submit a new booking.
+- **View & Edit Booking (Read & Update):** Students can view their booking list and update details such as the date or time slot.
+- **Cancel Booking (Delete):** Students or administrators can cancel and remove an unwanted or invalid booking record.
+- **Manage Facilities (Admin CRUD):** Administrators can add, view, update, and remove court or equipment listings.
 
 ### 6. Entity Relationship Diagram (ERD)
-
-
+The Entity Relationship Diagram (ERD) below shows the main database tables and relationships for **SportCourtHub**[cite: 1]:
+- **`users` to `bookings` (One-to-Many):** One student/user can make multiple bookings, while each booking belongs to one user.
+- **`courts_and_equipment` to `bookings` (One-to-Many):** One court or sports equipment item can appear in many bookings over time.
+![Entity Relationship Diagram](erd.png)
 
 ### 7. Sequence Diagram
-The sequence diagram below illustrate how an IIUM student interacts with **SportCourtHub* when submitting a court booking through the Laravel Model-View-Controller (MVC) flow (Route -> Controller -> Model/Database -> Blade View).
+The sequence diagram below illustrate how an IIUM student interacts with SportCourtHub when submitting a court booking through the Laravel Model-View-Controller (MVC) flow (Route -> Controller -> Model/Database -> Blade View).
 ![Sequence Diagram](sequence-diagram.png)
 
 ### 8. References
